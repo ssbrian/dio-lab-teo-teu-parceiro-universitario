@@ -1,0 +1,34 @@
+[
+  {
+    "nome": "Conta Bradesco Universitário",
+    "categoria": "conta_universitaria",
+    "risco": "nenhum",
+    "rentabilidade": "Não aplicável (foco em organização do dia a dia)",
+    "aporte_minimo": 0.00,
+    "indicado_para": "Estudantes que estão começando a organizar bolsa, estágio e gastos da faculdade"
+  },
+  {
+    "nome": "Cursos Online Bradesco Universitário",
+    "categoria": "educacao",
+    "risco": "nenhum",
+    "rentabilidade": "Não aplicável (economia em capacitação)",
+    "aporte_minimo": 0.00,
+    "indicado_para": "Quem quer aprender programação, idiomas ou novas habilidades gastando menos"
+  },
+  {
+    "nome": "Acesso Facilitado a Cinema",
+    "categoria": "lazer",
+    "risco": "nenhum",
+    "rentabilidade": "Não aplicável (desconto em ingressos)",
+    "aporte_minimo": 0.00,
+    "indicado_para": "Estudantes que querem manter momentos de lazer sem apertar o orçamento do mês"
+  },
+  {
+    "nome": "Parceria Bradesco e CIEE",
+    "categoria": "carreira",
+    "risco": "nenhum",
+    "rentabilidade": "Não aplicável (apoio na busca por estágio)",
+    "aporte_minimo": 0.00,
+    "indicado_para": "Universitários em busca do primeiro estágio ou evolução na carreira"
+  }
+]
