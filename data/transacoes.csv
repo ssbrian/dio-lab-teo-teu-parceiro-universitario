@@ -1,11 +1,14 @@
 data,descricao,categoria,valor,tipo
-2025-10-01,Salário,receita,5000.00,entrada
-2025-10-02,Aluguel,moradia,1200.00,saida
-2025-10-03,Supermercado,alimentacao,450.00,saida
-2025-10-05,Netflix,lazer,55.90,saida
-2025-10-07,Farmácia,saude,89.00,saida
-2025-10-10,Restaurante,alimentacao,120.00,saida
-2025-10-12,Uber,transporte,45.00,saida
-2025-10-15,Conta de Luz,moradia,180.00,saida
-2025-10-20,Academia,saude,99.00,saida
-2025-10-25,Combustível,transporte,250.00,saida
+2026-10-01,Bolsa estágio,receita,1600.00,entrada
+2026-10-01,Ajuda de custo dos pais,receita,1500.00,entrada
+2026-10-02,República estudantil (aluguel e contas),moradia,580.00,saida
+2026-10-03,Supermercado,alimentacao,260.00,saida
+2026-10-05,Recarga transporte universitário,transporte,110.00,saida
+2026-10-07,Curso online de Python,estudos,89.90,saida
+2026-10-10,Cinema e pipoca,lazer,54.00,saida
+2026-10-12,Restaurante universitário e lanches,alimentacao,68.00,saida
+2026-10-15,Xerox e apostilas,estudos,42.00,saida
+2026-10-18,Monitoria de cálculo,receita,300.00,entrada
+2026-10-20,Mensalidade curso de inglês,estudos,185.00,saida
+2026-10-22,Academia,saude,79.90,saida
+2026-10-25,Uber volta da aula noturna,transporte,49.00,saida
