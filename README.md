@@ -38,4 +38,6 @@ Com a interface aberta no navegador, cole sua chave da API da **Groq** (`gsk_...
 
 Todos os 5 cenários registrados em `docs/04-metricas.md` foram validados como corretos: soma de gastos com alimentação (`R$ 328,00`), explicação educativa para perfil conservador, recusa fora de escopo, tratamento de produto inexistente e sugestão proativa de benefícios universitários.
 
-![Evidência de execução do Téo (Teste 1)](assets/teste1.png)
+Ao final do projeto, adicionei um plano de fundo gerado por IA para dar mais personalidade e identidade visual ao Téo, reunindo o personagem e a logo do Bradesco.
+
+![Evidência de execução do Téo (Teste 1)](assets/readme.png)
