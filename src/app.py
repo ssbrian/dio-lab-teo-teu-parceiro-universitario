@@ -1,11 +1,55 @@
+import base64
 import json
+from pathlib import Path
 import pandas as pd
 import streamlit as st
 from groq import Groq
 
-st.set_page_config(page_title="Téo — Teu Parceiro Financeiro", page_icon="🎓")
-st.title("Téo, teu parceiro financeiro 🎓")
+def aplicar_background(caminho_imagem: str):
+    arquivo = Path(caminho_imagem)
+    if not arquivo.exists():
+        return
 
+    extensao = arquivo.suffix.lstrip(".").lower()
+    mime = "jpeg" if extensao in ("jpg", "jpeg") else extensao
+    codificada = base64.b64encode(arquivo.read_bytes()).decode()
+
+    st.markdown(
+        f"""
+        <style>
+        [data-testid="stAppViewContainer"] {{
+            background-color: #ffffff;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, 0.60), rgba(255, 255, 255, 0.92)),
+                url("data:image/{mime};base64,{codificada}");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            background-attachment: fixed;
+            opacity: 1;
+        }}
+        [data-testid="stHeader"],
+        [data-testid="stBottom"] > div {{
+            background: transparent;
+        }}
+                [data-testid="stAppViewContainer"] h1 {{
+            color: #000000;
+        }}
+                [data-testid="stAppViewContainer"] h1,
+        [data-testid="stWidgetLabel"] p,
+        [data-testid="stChatMessageContent"],
+        [data-testid="stChatMessageContent"] * {{
+            color: #000000;
+        }}
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+aplicar_background("./assets/background.png")
+
+st.title("Téo, teu parceiro financeiro 🎓")
 # Linha para inserir a chave da API
 api_key = st.text_input("Cole sua chave da API da Groq:", type="password", placeholder="gsk_...")
 
