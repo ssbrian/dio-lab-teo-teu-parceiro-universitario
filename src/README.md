@@ -1,6 +1,6 @@
 # Código da Aplicação
 
-Esta pasta contém o código do **Téo**, agente financeiro educativo voltado para estudantes universitários clientes **Bradesco Universitário**.
+Esta pasta contém o código do **Téo**, agente financeiro educativo voltado para estudantes universitários clientes **Bradesco Universitário**. O código-fonte completo está no arquivo "app.py".
 
 ## Estrutura Atual
 
