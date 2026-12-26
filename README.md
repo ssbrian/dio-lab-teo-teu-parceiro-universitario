@@ -38,4 +38,4 @@ Todos os 5 cenários registrados em `docs/04-metricas.md` foram validados como c
 
 Ao final do projeto, adicionei um plano de fundo gerado por IA para dar mais personalidade e identidade visual ao Téo, reunindo o personagem e a logo do Bradesco.
 
-![Evidência de execução do Téo (Teste 1)](assets/readme.png)
+![Plano de fundo do Téo com a logo do Bradesco](assets/readme.png)
