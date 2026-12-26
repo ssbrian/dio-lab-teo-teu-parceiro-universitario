@@ -31,3 +31,7 @@ streamlit run src/app.py
 ```
 
 Ao abrir a interface no navegador, cole sua chave da API da **Groq** (`gsk_...`) no campo **Cole sua chave da API da Groq:** e envie sua dúvida no chat. Esse campo foi colocado na própria tela apenas para proteger a minha chave pessoal (sem expô-la no repositório) e facilitar para que qualquer outra pessoa teste o agente sem precisar modificar nada no código. A aplicação utiliza o modelo `openai/gpt-oss-120b` e mantém na tela apenas a última pergunta e a última resposta.
+
+## Evidência de Execução
+
+![Evidência de execução do Téo (Teste 1)](../assets/teste1.png)
