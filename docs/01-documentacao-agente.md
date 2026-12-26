@@ -57,22 +57,23 @@ Jovens universitários — especialmente calouros e estudantes em início de car
 
 ```mermaid
 flowchart TD
-    A[Cliente] -->|Mensagem| B[Interface]
-    B --> C[LLM]
-    C --> D[Base de Conhecimento]
+    A[Estudante] -->|Chave da API Groq e pergunta| B[Interface Streamlit]
+    B --> C[Carregamento em Cache]
+    C --> D[Base de Conhecimento em ./data/]
     D --> C
-    C --> E[Validação]
-    E --> F[Resposta]
+    B -->|SYSTEM_PROMPT + contexto + pergunta| E[LLM via API Groq: openai/gpt-oss-120b]
+    E --> F[Regras de Escopo e Anti-Alucinação no Prompt]
+    F --> G[Resposta na Tela: última pergunta e última resposta]
 ```
 
 ### Componentes
 
 | Componente | Descrição |
 |------------|-----------|
-| Interface | [ex: Chatbot em Streamlit] |
-| LLM | [ex: GPT-4 via API] |
-| Base de Conhecimento | [ex: JSON/CSV com dados do cliente] |
-| Validação | [ex: Checagem de alucinações] |
+| Interface | Aplicação em Streamlit (`src/app.py`) com campo `type="password"` para a chave da API da Groq (`gsk_...`), `st.chat_input` e exibição apenas da última pergunta e da última resposta via `st.session_state` |
+| LLM | Modelo `openai/gpt-oss-120b` acessado pela biblioteca oficial `groq` (`temperature=0.4`) |
+| Base de Conhecimento | Cinco arquivos locais em `./data/` carregados com `@st.cache_data` (`historico_atendimento.csv`, `transacoes.csv`, `perfil_investidor.json`, `produtos_financeiros.json` e `beneficios_universitarios.json`) |
+| Validação | Regras no `SYSTEM_PROMPT` e exemplos _few-shot_ (uso exclusivo dos dados recebidos, proibição de recomendação explícita de investimento, foco educativo e sugestão proativa de benefícios do **Bradesco Universitário**), além de aviso para chave vazia e bloco `try/except` na chamada da API |
 
 ---
 
