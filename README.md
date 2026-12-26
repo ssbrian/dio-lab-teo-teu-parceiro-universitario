@@ -1,12 +1,10 @@
 # 🤖 Téo — Agente Financeiro Educativo 🎓
 
-Protótipo desenvolvido para o desafio da DIO. O **Téo** apoia clientes do **Bradesco Universitário** na organização do orçamento, na construção da primeira reserva de emergência e no uso de benefícios ligados à vida acadêmica, sem fazer recomendação direta de investimento.
+Protótipo desenvolvido para o desafio da DIO. O **Téo** apoia clientes do **Bradesco Universitário** com uma linguagem jovem na organização do orçamento, na construção da primeira reserva de emergência e no uso de benefícios ligados à vida acadêmica, sem fazer recomendação direta de investimento.
 
 ## 🎥 Pitch em Vídeo (3 minutos)
 
-Assista à apresentação completa do projeto: [Link do vídeo]
-
-> O roteiro falado e o checklist da gravação estão em `docs/05-pitch.md`.
+Assista à apresentação completa do projeto: [Assistir ao vídeo no YouTube](https://youtu.be/wXabVNSKj3U)
 
 ## 💡 O Que o Téo Faz
 
