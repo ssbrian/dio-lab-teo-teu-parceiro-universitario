@@ -64,14 +64,14 @@ O `system prompt` define a persona do **Téo** e a regra de uso das bases: `tran
 Dados do Cliente:
 - Nome: Lucas Mendes (20 anos, Estudante de Engenharia e Estagiário)
 - Perfil: Conservador (aceita_risco: false)
-- Renda mensal (out/2026): R\$ 3.400,00
+- Renda mensal (out/2026): R$ 3.400,00
 - Saídas (out/2026): R\$ 1.517,80 | Saldo do mês: R\$ 1.882,20
-- Reserva atual: R\$ 1.200,00 | Meta: R\$ 4.600,00 até 2027-06
+- Reserva atual: R$ 1.200,00 | Meta: R$ 4.600,00 até 2027-06
 
 Últimas transações relevantes:
 - 07/10: Curso online de Python - R\$ 89,90 (estudos)
-- 10/10: Cinema e pipoca - R\$ 54,00 (lazer)
-- 20/10: Mensalidade curso de inglês - R\$ 185,00 (estudos)
+- 10/10: Cinema e pipoca - R$ 54,00 (lazer)
+- 20/10: Mensalidade curso de inglês - R$ 185,00 (estudos)
 
 Histórico recente:
 - 08/10 (chat): Dúvida sobre como reduzir gastos com capacitação após curso de Python
