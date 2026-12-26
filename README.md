@@ -1,149 +1,41 @@
-# 🤖 Agente Financeiro Inteligente com IA Generativa
+# 🤖 Téo — Agente Financeiro Educativo 🎓
 
-## Contexto
+Protótipo desenvolvido para o desafio da DIO. O **Téo** apoia clientes do **Bradesco Universitário** na organização do orçamento, na construção da primeira reserva de emergência e no uso de benefícios ligados à vida acadêmica, sem fazer recomendação direta de investimento.
 
-Os assistentes virtuais no setor financeiro estão evoluindo de simples chatbots reativos para **agentes inteligentes e proativos**. Neste desafio, você vai idealizar e prototipar um agente financeiro que utiliza IA Generativa para:
+## 🎥 Pitch em Vídeo (3 minutos)
 
-- **Antecipar necessidades** ao invés de apenas responder perguntas
-- **Personalizar** sugestões com base no contexto de cada cliente
-- **Cocriar soluções** financeiras de forma consultiva
-- **Garantir segurança** e confiabilidade nas respostas (anti-alucinação)
+Assista à apresentação completa do projeto: [Link do vídeo]
 
-> [!TIP]
-> Na pasta [`examples/`](./examples/) você encontra referências de implementação para cada etapa deste desafio.
+> O roteiro falado e o checklist da gravação estão em `docs/05-pitch.md`.
 
----
+## 💡 O Que o Téo Faz
 
-## O Que Você Deve Entregar
+- **Consulta contextualizada:** cruza registros fornecidos pelo cliente com os catálogos do banco antes de responder. Para esta demonstração, `./data/` reúne os dados do cliente fictício Lucas (`transacoes.csv`, `historico_atendimento.csv` e `perfil_investidor.json`) e os catálogos de produtos e benefícios (`produtos_financeiros.json` e `beneficios_universitarios.json`).
+- **Educação financeira sem indicação direta:** explica conceitos como reserva de emergência e renda fixa respeitando o perfil conservador, sem dizer onde aplicar o dinheiro.
+- **Proatividade com benefícios:** relaciona despesas reais do mês (alimentação, cinema, cursos e transporte) a vantagens universitárias e oportunidades via CIEE.
+- **Limites contra alucinação:** recusa perguntas fora do tema financeiro e admite quando um produto não existe na base.
 
-### 1. Documentação do Agente
+## 📁 Documentação e Pastas
 
-Defina **o que** seu agente faz e **como** ele funciona:
+- `docs/` — reúne os 5 documentos do projeto (do escopo e arquitetura até avaliação e roteiro do pitch).
+- `data/` — concentra os 5 arquivos simulados usados no contexto da conversa (em CSV e JSON).
+- `src/` — guarda `app.py`, `requirements.txt` e o guia local de execução.
+- `assets/` — armazena os prints dos 5 cenários validados (`teste1.png` até `teste5.png`).
+- `examples/` — mantém os materiais de referência do desafio original.
 
-- **Caso de Uso:** Qual problema financeiro ele resolve? (ex: consultoria de investimentos, planejamento de metas, alertas de gastos)
-- **Persona e Tom de Voz:** Como o agente se comporta e se comunica?
-- **Arquitetura:** Fluxo de dados e integração com a base de conhecimento
-- **Segurança:** Como evitar alucinações e garantir respostas confiáveis?
+## ▶️ Como Executar Localmente
 
-📄 **Template:** [`docs/01-documentacao-agente.md`](./docs/01-documentacao-agente.md)
+Execute os comandos a partir da **raiz do repositório**, pois a aplicação lê `./data/` por caminho relativo:
 
----
-
-### 2. Base de Conhecimento
-
-Utilize os **dados mockados** disponíveis na pasta [`data/`](./data/) para alimentar seu agente:
-
-| Arquivo | Formato | Descrição |
-|---------|---------|-----------|
-| `transacoes.csv` | CSV | Histórico de transações do cliente |
-| `historico_atendimento.csv` | CSV | Histórico de atendimentos anteriores |
-| `perfil_investidor.json` | JSON | Perfil e preferências do cliente |
-| `produtos_financeiros.json` | JSON | Produtos e serviços disponíveis |
-
-Você pode adaptar ou expandir esses dados conforme seu caso de uso.
-
-📄 **Template:** [`docs/02-base-conhecimento.md`](./docs/02-base-conhecimento.md)
-
----
-
-### 3. Prompts do Agente
-
-Documente os prompts que definem o comportamento do seu agente:
-
-- **System Prompt:** Instruções gerais de comportamento e restrições
-- **Exemplos de Interação:** Cenários de uso com entrada e saída esperada
-- **Tratamento de Edge Cases:** Como o agente lida com situações limite
-
-📄 **Template:** [`docs/03-prompts.md`](./docs/03-prompts.md)
-
----
-
-### 4. Aplicação Funcional
-
-Desenvolva um **protótipo funcional** do seu agente:
-
-- Chatbot interativo (sugestão: Streamlit, Gradio ou similar)
-- Integração com LLM (via API ou modelo local)
-- Conexão com a base de conhecimento
-
-📁 **Pasta:** [`src/`](./src/)
-
----
-
-### 5. Avaliação e Métricas
-
-Descreva como você avalia a qualidade do seu agente:
-
-**Métricas Sugeridas:**
-- Precisão/assertividade das respostas
-- Taxa de respostas seguras (sem alucinações)
-- Coerência com o perfil do cliente
-
-📄 **Template:** [`docs/04-metricas.md`](./docs/04-metricas.md)
-
----
-
-### 6. Pitch
-
-Grave um **pitch de 3 minutos** (estilo elevador) apresentando:
-
-- Qual problema seu agente resolve?
-- Como ele funciona na prática?
-- Por que essa solução é inovadora?
-
-📄 **Template:** [`docs/05-pitch.md`](./docs/05-pitch.md)
-
----
-
-## Ferramentas Sugeridas
-
-Todas as ferramentas abaixo possuem versões gratuitas:
-
-| Categoria | Ferramentas |
-|-----------|-------------|
-| **LLMs** | [ChatGPT](https://chat.openai.com/), [Copilot](https://copilot.microsoft.com/), [Gemini](https://gemini.google.com/), [Claude](https://claude.ai/), [Ollama](https://ollama.ai/) |
-| **Desenvolvimento** | [Streamlit](https://streamlit.io/), [Gradio](https://www.gradio.app/), [Google Colab](https://colab.research.google.com/) |
-| **Orquestração** | [LangChain](https://www.langchain.com/), [LangFlow](https://www.langflow.org/), [CrewAI](https://www.crewai.com/) |
-| **Diagramas** | [Mermaid](https://mermaid.js.org/), [Draw.io](https://app.diagrams.net/), [Excalidraw](https://excalidraw.com/) |
-
----
-
-## Estrutura do Repositório
-
-```
-📁 lab-agente-financeiro/
-│
-├── 📄 README.md
-│
-├── 📁 data/                          # Dados mockados para o agente
-│   ├── historico_atendimento.csv     # Histórico de atendimentos (CSV)
-│   ├── perfil_investidor.json        # Perfil do cliente (JSON)
-│   ├── produtos_financeiros.json     # Produtos disponíveis (JSON)
-│   └── transacoes.csv                # Histórico de transações (CSV)
-│
-├── 📁 docs/                          # Documentação do projeto
-│   ├── 01-documentacao-agente.md     # Caso de uso e arquitetura
-│   ├── 02-base-conhecimento.md       # Estratégia de dados
-│   ├── 03-prompts.md                 # Engenharia de prompts
-│   ├── 04-metricas.md                # Avaliação e métricas
-│   └── 05-pitch.md                   # Roteiro do pitch
-│
-├── 📁 src/                           # Código da aplicação
-│   └── app.py                        # (exemplo de estrutura)
-│
-├── 📁 assets/                        # Imagens e diagramas
-│   └── ...
-│
-└── 📁 examples/                      # Referências e exemplos
-    └── README.md
+```bash
+pip install -r src/requirements.txt
+streamlit run src/app.py
 ```
 
----
+Com a interface aberta no navegador, cole sua chave da API da **Groq** (`gsk_...`) no campo **Cole sua chave da API da Groq:** e envie sua pergunta. Esse campo fica na própria tela para proteger a chave pessoal e permitir testes sem editar o código. A aplicação usa o modelo `openai/gpt-oss-120b` e exibe apenas a última interação.
 
-## Dicas Finais
+## ✅ Avaliação
 
-1. **Comece pelo prompt:** Um bom system prompt é a base de um agente eficaz
-2. **Use os dados mockados:** Eles garantem consistência e evitam problemas com dados sensíveis
-3. **Foque na segurança:** No setor financeiro, evitar alucinações é crítico
-4. **Teste cenários reais:** Simule perguntas que um cliente faria de verdade
-5. **Seja direto no pitch:** 3 minutos passam rápido, vá ao ponto
+Todos os 5 cenários registrados em `docs/04-metricas.md` foram validados como corretos: soma de gastos com alimentação (`R$ 328,00`), explicação educativa para perfil conservador, recusa fora de escopo, tratamento de produto inexistente e sugestão proativa de benefícios universitários.
+
+![Evidência de execução do Téo (Teste 1)](assets/teste1.png)
